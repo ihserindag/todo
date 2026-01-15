@@ -42,7 +42,7 @@ function App() {
   return (
     <div className="app-container">
       <div className="header">
-        <h1 className="title">Focus List</h1>
+        <h1 className="title">Test List</h1>
         <p className="subtitle">
           {stats.total === 0 
             ? "What's your main focus today?" 
